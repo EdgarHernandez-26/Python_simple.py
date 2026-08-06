@@ -1,2 +1,2 @@
-# calculadora.py
-código de una calculadora simple, usando tkinter
+# Líneas de código simples en Python
+códigos simples en Pyhton
