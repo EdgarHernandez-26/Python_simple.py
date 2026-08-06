@@ -1,2 +1,2 @@
 # Líneas de código simples en Python
-códigos simples en Pyhton
+Códigos simples en Pyhton
