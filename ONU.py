@@ -4,7 +4,7 @@ import tkinter as tk
 from datetime import datetime
 
 
-leer = et.parse(r"C:\Users\Edgar Hernández\Downloads\consolidatedLegacyByNAME.xml")
+leer = et.parse(r"C:\Users\Edg*******\Downloads\consolidatedLegacyByNAME.xml")
 
 data = leer.getroot()
 
